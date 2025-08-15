@@ -1,0 +1,35 @@
+export default {
+  light: {
+    main: "#68DDBA",
+    secondary: "#320097",
+    gray: "#6b7280",
+    lightGray: "#cbcbcbff",
+    black: "#000",
+    white: "#fff",
+    background: "#F5F7FA",
+    error: "#C5221F",
+    cardBackground: "#fff",
+    text: "#000",
+    border: "#e5e7eb",
+    badgeBackground:"#E6E6FA",
+    countText:"#320097",
+    selectedColor:"#d7edd8ff"
+  },
+
+  dark: {
+    main: "#68DDBA", 
+    secondary: "#ffffff",
+    gray: "#9ca3af",
+    lightGray: "#6b7280",
+    black: "#000",
+    white: "#fff",
+    background: "#0d1117", 
+    cardBackground: "#161b22", 
+    text: "#fff",
+    border: "#30363d", 
+    error: "#f85149",
+    badgeBackground:"#2b3b30ff",
+    countText:"#68DDBA",
+    selectedColor: "#2b3b30ff",
+  },
+};
